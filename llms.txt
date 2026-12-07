@@ -1,0 +1,15 @@
+# Thermal Output Phase Recovery
+
+> Sharp phase-metrology tolerance for a qubit sensor colliding with a full-rank thermal qubit, with local bath-output measurements and retention of the sensor output.
+
+- [Start](README.md): principal claims, physical meaning, scope and reader routes.
+- [Scientific account](science/README.md): guided sequence through the model, construction and converse.
+- [Exact model](science/model.md): fixed detector POVM, fresh baths, conditional gate phase, all-trial accounting and uniform asymptotic statements.
+- [Readout](science/detector-readout.md): exact ideal observable, a local polar receiver and GHZ block information.
+- [Causal converse](science/converse.md): hidden refinement and explicit Kraus gauge.
+- [Simultaneous sensing](science/concurrent-sensing.md): specified Hamiltonian, local tolerance law and ideal leading coefficient.
+- [Learn](learning/README.md): Watrous bridge and 30 milestones.
+- [Verify](verification/README.md): deterministic checks and commands.
+- [Compare](references/RELATED_WORK.md): closest work, educational source and proof dependencies.
+
+Scope: detector effects may depend on the number of calls but are fixed within a run. The phase reference is calibrated, the full-rank bath inputs are fresh, and every attempted call counts. The sharp scaling is for local Fisher information. The two signal timing models are specified separately.
