@@ -8,3 +8,5 @@ A finite-temperature collision can hide an input phase in correlations between t
 4. [Simultaneous sensing and exchange](concurrent-sensing.md) proves the same tolerance law during the specified Hamiltonian and derives its ideal coefficient.
 
 The [related-work account](../references/RELATED_WORK.md) records attribution and closest comparisons. The [verifier](../verification/README.md) checks finite matrix and measurement examples.
+
+[Finite detector phase token](finite-detector-token.md) studies two fixed GHZ calls with one detector reference state, causal charge-span caps and joint sensor readout.
