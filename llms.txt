@@ -13,3 +13,5 @@
 - [Compare](references/RELATED_WORK.md): closest work, educational source and proof dependencies.
 
 Scope: detector effects may depend on the number of calls but are fixed within a run. The phase reference is calibrated, the full-rank bath inputs are fresh, and every attempted call counts. The sharp scaling is for local Fisher information. The two signal timing models are specified separately.
+
+- [Finite detector phase token](science/finite-detector-token.md): two GHZ calls, causal detector charge spans, joint sensor SLD score, and coarse parity.

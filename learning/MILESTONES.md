@@ -375,3 +375,5 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) for the targeted anchor reading. The
 **Conceptual connection.** Integrate the mechanism, detector tolerance and causal converse into one scientific answer, and locate collective bath readout and global phase estimation outside the established scope.
 
 **Canonical sources.** [Model](../science/model.md) · [Receiver](../science/detector-readout.md) · [Converse](../science/converse.md) · [Concurrent sensing](../science/concurrent-sensing.md) · [Research attribution](../references/RELATED_WORK.md)
+
+**Finite-reference application.** Read the [relational phase bridge](FINITE_TOKEN_BRIDGE.md) and [two-collision comparison](../science/finite-detector-token.md). For the fixed GHZ probe, explain why the two-sign record, its terminal-charge refinement and the binary sensor parity have different Fisher information.

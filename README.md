@@ -20,6 +20,10 @@ Every receiver in the construction uses individual bath and sensor measurements,
 | [Learning route](learning/README.md) | Follow the Watrous bridge and 30 milestones |
 | [Verification](verification/README.md) and [related work](references/RELATED_WORK.md) | Reproduce finite checks and inspect the proof's dependencies |
 
+## A finite detector phase reference
+
+The [two-call finite-token companion](science/finite-detector-token.md) replaces the bath detector's reference with one aligned quantum token. [Streaming Phase Reference Readout](https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout) supplies the causal charge budget. On the fixed two-qubit GHZ probe, the optimal full-record Fisher information goes from 2.208451840839 at width 1 to exactly 500/219 at width 2.
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
