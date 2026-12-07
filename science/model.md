@@ -2,7 +2,7 @@
 
 ## The experiment
 
-A sensor qubit carries an unknown, common, dimensionless phase $\varphi$ through $e^{-i\varphi Z_S/2}$. It then collides with a fresh equal-gap bath qubit in $\tau=\operatorname{diag}(p,q)$, with $p,q>0$ and $p+q=1$. In the ordered basis $00,01,10,11$ the collision has matrix
+A sensor qubit carries an unknown, common, dimensionless phase $\varphi$ through $e^{-i\varphi Z_S/2}$. It then collides with a fresh equal-gap bath qubit in $\tau=\mathrm{diag}(p,q)$, with $p,q>0$ and $p+q=1$. In the ordered basis $00,01,10,11$ the collision has matrix
 
 ```math
 U_0=
@@ -14,15 +14,15 @@ U_0=
 \end{pmatrix}.
 ```
 
-Here $c,s>0$ and $c^2+s^2=1$. The sensor output remains quantum. A fixed finite qubit POVM $\{E_m\}$ yields a classical flag from the departing bath qubit. The bath preparation label and purification are unavailable. The apparatus supplies a calibrated classical phase reference, and bath measurements are individual. The same detector is used within an experiment of $N$ calls. Its effects may depend on $N$.
+Here $c,s>0$ and $c^2+s^2=1$. The sensor output remains quantum. A fixed finite qubit POVM $\lbrace E_m\rbrace $ yields a classical flag from the departing bath qubit. The bath preparation label and purification are unavailable. The apparatus supplies a calibrated classical phase reference, and bath measurements are individual. The same detector is used within an experiment of $N$ calls. Its effects may depend on $N$.
 
-A single-use instrument is $\Lambda_m(\rho)=\operatorname{Tr}_B[(I\otimes E_m) U_0(\rho\otimes\tau)U_0^\dagger]$. For a positive effect, inserting its square root on both sides gives the same partial trace. The output consists of $\Lambda_m(e^{-i\varphi Z/2}\rho e^{i\varphi Z/2})$ and the classical label $m$.
+A single-use instrument is $\Lambda_m(\rho)=\mathrm{Tr}_B[(I\otimes E_m) U_0(\rho\otimes\tau)U_0^\dagger]$. For a positive effect, inserting its square root on both sides gives the same partial trace. The output consists of $\Lambda_m(e^{-i\varphi Z/2}\rho e^{i\varphi Z/2})$ and the classical label $m$.
 
 We charge every call, including erasures, and optimize local Fisher information over all sensor-side preparations, causal operations and final measurements. Sensor controls, preparation of entangled probes, classical processing and optional noiseless ancillary memory are supplied. The attaining construction uses $N$ exposed sensor calls in independent GHZ blocks and no protected ancillary memory. The lower bound describes local sensitivity, with the preparation offset available for the known operating point. A global phase estimate would also require resolving aliases.
 
 ## The detector defect and the conditional phase
 
-Write $E_m=w_m(I+\mathbf r_m\cdot\boldsymbol\sigma)$, where $w_m=\operatorname{Tr}(E_m)/2$. Ignore zero effects. Then $\sum_m w_m=1$, $\sum_m w_m\mathbf r_m=0$ and $|\mathbf r_m|\le 1$. Let $t_m=|\mathbf r_{m,\perp}|$, $z_m=r_{mz}$, and define
+Write $E_m=w_m(I+\mathbf r_m\cdot\boldsymbol\sigma)$, where $w_m=\mathrm{Tr}(E_m)/2$. Ignore zero effects. Then $\sum_m w_m=1$, $\sum_m w_m\mathbf r_m=0$ and $|\mathbf r_m|\le 1$. Let $t_m=|\mathbf r_{m,\perp}|$, $z_m=r_{mz}$, and define
 
 ```math
 D=\sum_mw_m(1-t_m^2),\qquad \kappa=\sin(\chi/2).
@@ -34,7 +34,7 @@ For phase encoding before collision, the canonical matrix covers every nondegene
 
 ## Results
 
-Fix $c,s,p,q$ as above and $0\le\chi_0<\pi$. Uniformly for all fixed finite bath POVMs and $|\chi|\le\chi_0$, the split-encoding optimum is
+Fix $c,s,p,q$ as above and $0\le\chi_0\lt \pi$. Uniformly for all fixed finite bath POVMs and $|\chi|\le\chi_0$, the split-encoding optimum is
 
 ```math
 F_N^\star=\Theta\!\left(N\min\!\left\{N,\frac{1}{D+\kappa^2}\right\}\right),

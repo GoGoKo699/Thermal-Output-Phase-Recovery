@@ -21,9 +21,9 @@ p s E_{10} & c(p E_{00}+q e^{-i\chi}E_{11})\\
 \end{pmatrix}.
 ```
 
-The sensor party chooses the spectral measurement of a polar unitary $V_m$ satisfying $\operatorname{Tr}(V_m B_m)=\|B_m\|_1$. If $P_{m,y}$ are its spectral projectors, the fine outcomes have coefficients $C_{m,y}=\operatorname{Tr}(P_{m,y}B_m)$. The sum over $y$ of their absolute values equals $\|B_m\|_1$. The polar choice gives one inequality by decomposing the trace. The reverse inequality follows by choosing unit-modulus phases on the eigenspaces to align the terms, then applying trace-norm duality. This readout needs one projective sensor measurement conditional on the flag.
+The sensor party chooses the spectral measurement of a polar unitary $V_m$ satisfying $\mathrm{Tr}(V_m B_m)=\lVert B_m\rVert _1$. If $P_{m,y}$ are its spectral projectors, the fine outcomes have coefficients $C_{m,y}=\mathrm{Tr}(P_{m,y}B_m)$. The sum over $y$ of their absolute values equals $\lVert B_m\rVert _1$. The polar choice gives one inequality by decomposing the trace. The reverse inequality follows by choosing unit-modulus phases on the eigenspaces to align the terms, then applying trace-norm duality. This readout needs one projective sensor measurement conditional on the flag.
 
-For a two-by-two matrix $B$, $\|B\|_1^2=\operatorname{Tr}(B^\dagger B)+2|\det B|$. Consequently $G=\sum_m\|B_m\|_1$ satisfies
+For a two-by-two matrix $B$, $\lVert B\rVert _1^2=\mathrm{Tr}(B^\dagger B)+2|\det B|$. Consequently $G=\sum_m\lVert B_m\rVert _1$ satisfies
 
 ```math
 \|B_m\|_1
@@ -45,6 +45,6 @@ For a $k$-probe GHZ state, a tuple of local outcomes has probability $P_j+\Re[e^
 
 Randomize $\beta$ between $0$ and $\pi/2$ and retain that setting. Add the squared derivatives for the two settings and bound each outcome probability above by $2P_j$. The average Fisher information is at least $(k^2/4)\sum_j |C_j|^2/P_j$. Cauchy–Schwarz gives a lower bound of $k^2G^{2k}/4$. Indices with $P_j=0$ contribute zero. A zero-probability outcome has zero derivative at that point and the other setting suffices for a nonzero phase slope.
 
-Choose $k$ comparable to $\min\{N,(D+\kappa^2)^{-1}\}$, with $k\ge1$. The visibility raised to the block size is bounded below uniformly. At least $N/(2k)$ whole blocks fit. This gives the claimed lower bound with every call charged.
+Choose $k$ comparable to $\min\lbrace N,(D+\kappa^2)^{-1}\rbrace $, with $k\ge1$. The visibility raised to the block size is bounded below uniformly. At least $N/(2k)$ whole blocks fit. This gives the claimed lower bound with every call charged.
 
 For a rank-one equatorial POVM and $\chi=0$, $G=1$ and $P_j=|C_j|$ for every tuple. At a regular preparation offset the Fisher summand reduces to $k^2P_j[1-\cos(k\varphi+\beta+\arg C_j)]$. Normalization gives $k^2$ after summation. There are finitely many tuple phases, so a regular offset exists at any specified operating point.

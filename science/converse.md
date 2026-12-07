@@ -50,7 +50,7 @@ z/p & i x\kappa e^{-it}/(c\sqrt{pq})\\
 \end{pmatrix}.
 ```
 
-For the flagged Stinespring isometry $V$, the hidden-space expectation is $V^\dagger h V=Z/2$. The gauge block satisfies $\|h_l\|^2\le C(z_l^2+x_l^2\kappa^2)/S^2$, with $C$ fixed by $c,p,q$. For each $l$, the positive operator from the weighted Kraus pair is at most $\lambda_l I$, since each contraction with a normalized bath-output row has norm at most one. Hence
+For the flagged Stinespring isometry $V$, the hidden-space expectation is $V^\dagger h V=Z/2$. The gauge block satisfies $\lVert h_l\rVert ^2\le C(z_l^2+x_l^2\kappa^2)/S^2$, with $C$ fixed by $c,p,q$. For each $l$, the positive operator from the weighted Kraus pair is at most $\lambda_l I$, since each contraction with a normalized bath-output row has norm at most one. Hence
 
 ```math
 \|V^\dagger h^2V\|\le C'\,(D+\kappa^2)^{-1}.
@@ -60,6 +60,6 @@ For the flagged Stinespring isometry $V$, the hidden-space expectation is $V^\da
 
 The parameter-dependent dilation $e^{i\varphi h}V e^{-i\varphi Z/2}$ implements the same received channel. At zero its derivative $\dot V$ satisfies $V^\dagger\dot V=0$ and $\dot V^\dagger\dot V=V^\dagger h^2V-I/4$. The argument can be centered at any operating phase because the phase acts on the input and the generator commutes with its own evolution.
 
-Purify all parameter-independent adaptive sensor operations and defer discarding. In the final state derivative, pair terms with differentiated calls at different times. Cancel the common later isometries. At the later differentiated call the contraction is $V^\dagger\dot V=0$ or its adjoint. Earlier memory and records act through identities on this contraction. All cross terms vanish, so the derivative norm squared is at most $N\|\dot V^\dagger\dot V\|$. The purified-state Fisher information is at most four times that norm squared and upper-bounds the information of the received output or any readout.
+Purify all parameter-independent adaptive sensor operations and defer discarding. In the final state derivative, pair terms with differentiated calls at different times. Cancel the common later isometries. At the later differentiated call the contraction is $V^\dagger\dot V=0$ or its adjoint. Earlier memory and records act through identities on this contraction. All cross terms vanish, so the derivative norm squared is at most $N\lVert \dot V^\dagger\dot V\rVert $. The purified-state Fisher information is at most four times that norm squared and upper-bounds the information of the received output or any readout.
 
 Without a gauge, each call contains one input rotation with derivative norm $1/2$. The triangle inequality gives the general $N^2$ bound. Combining yields the optimal order together with the [local receiver](detector-readout.md). The proof uses the actual local measurement and does not grant a coherent bath link to the receiver.
