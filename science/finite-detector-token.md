@@ -21,7 +21,7 @@ The two inputs to the bath ports are independently maximally mixed. Write $`U^{[
  &= \big[U^{[2]}(|\mathrm{GHZ}_\varphi\rangle\langle\mathrm{GHZ}_\varphi|
        \otimes I_{B_1B_2}/4)U^{[2]\dagger}\big]\otimes |+\rangle\langle+|_R,\\
 \sigma_j(\varphi)
- &= \operatorname{Tr}_{B_1B_2R}\big[(I_{S_1S_2}\otimes E_j)\,\Omega_\varphi\big].
+ &= \mathrm{Tr}_{B_1B_2R}\big[(I_{S_1S_2}\otimes E_j)\,\Omega_\varphi\big].
 \end{aligned}
 ```
 
@@ -59,7 +59,7 @@ Its first interarrival memory has charges $`0,1,2`$. One width-one variant resol
 
 For the optimized charge-window projection in the table, the first operation measures only the charge window. It preserves the charge-one degeneracy through to the final detector measurement. The sign-instrument rows apply the first sign measurement before resolving the charge window.
 
-A general width-one first stage can use two overlapping windows. In the input charge-one basis $`(|01\rangle,|10\rangle)_{B_1R}`$, take $`A=\operatorname{diag}(a,1-a)`$. The squared first Kraus operators are $`1\oplus A\oplus 0`$ and $`0\oplus(I_2-A)\oplus 1`$, with the window choice emitted immediately. The optimum chooses $`a\simeq0.6512281652`$ and resolves each effective last-slot measurement by charge. This receiver exceeds the width-two sign benchmark. Optimizing all detector flags at both widths gives a strict width-two advantage of about $`0.0746531820`$.
+A general width-one first stage can use two overlapping windows. In the input charge-one basis $`(|01\rangle,|10\rangle)_{B_1R}`$, take $`A=\mathrm{diag}(a,1-a)`$. The squared first Kraus operators are $`1\oplus A\oplus 0`$ and $`0\oplus(I_2-A)\oplus 1`$, with the window choice emitted immediately. The optimum chooses $`a\simeq0.6512281652`$ and resolves each effective last-slot measurement by charge. This receiver exceeds the width-two sign benchmark. Optimizing all detector flags at both widths gives a strict width-two advantage of about $`0.0746531820`$.
 
 At width two, the detector can retain the token and the first bath and emit a deterministic first flag. A charge-invariant measurement on the two baths and the token follows in the second slot. The optimized middle-charge effects are equal-modulus three-vector measurements with phases aligned at $`\varphi_0`$; the endpoint charge effects are singletons. Joint sensor readout is used for every resulting flag.
 
