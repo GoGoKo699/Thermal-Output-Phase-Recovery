@@ -45,6 +45,6 @@ For a $k$-probe GHZ state, a tuple of local outcomes has probability $P_j+\Re[e^
 
 Randomize $\beta$ between $0$ and $\pi/2$ and retain that setting. Add the squared derivatives for the two settings and bound each outcome probability above by $2P_j$. The average Fisher information is at least $(k^2/4)\sum_j |C_j|^2/P_j$. Cauchy–Schwarz gives a lower bound of $k^2G^{2k}/4$. Indices with $P_j=0$ contribute zero. A zero-probability outcome has zero derivative at that point and the other setting suffices for a nonzero phase slope.
 
-Choose $k$ comparable to $\min\lbrace N,(D+\kappa^2)^{-1}\rbrace $, with $k\ge1$. The visibility raised to the block size is bounded below uniformly. At least $N/(2k)$ whole blocks fit. This gives the claimed lower bound with every call charged.
+Choose $k$ comparable to $\min\lbrace N,(D+\kappa^2)^{-1}\rbrace$, with $k\ge1$. The visibility raised to the block size is bounded below uniformly. At least $N/(2k)$ whole blocks fit. This gives the claimed lower bound with every call charged.
 
 For a rank-one equatorial POVM and $\chi=0$, $G=1$ and $P_j=|C_j|$ for every tuple. At a regular preparation offset the Fisher summand reduces to $k^2P_j[1-\cos(k\varphi+\beta+\arg C_j)]$. Normalization gives $k^2$ after summation. There are finitely many tuple phases, so a regular offset exists at any specified operating point.

@@ -14,7 +14,7 @@ U_0=
 \end{pmatrix}.
 ```
 
-Here $c,s>0$ and $c^2+s^2=1$. The sensor output remains quantum. A fixed finite qubit POVM $\lbrace E_m\rbrace $ yields a classical flag from the departing bath qubit. The bath preparation label and purification are unavailable. The apparatus supplies a calibrated classical phase reference, and bath measurements are individual. The same detector is used within an experiment of $N$ calls. Its effects may depend on $N$.
+Here $c,s>0$ and $c^2+s^2=1$. The sensor output remains quantum. A fixed finite qubit POVM $\lbrace E_m\rbrace$ yields a classical flag from the departing bath qubit. The bath preparation label and purification are unavailable. The apparatus supplies a calibrated classical phase reference, and bath measurements are individual. The same detector is used within an experiment of $N$ calls. Its effects may depend on $N$.
 
 A single-use instrument is $\Lambda_m(\rho)=\mathrm{Tr}_B[(I\otimes E_m) U_0(\rho\otimes\tau)U_0^\dagger]$. For a positive effect, inserting its square root on both sides gives the same partial trace. The output consists of $\Lambda_m(e^{-i\varphi Z/2}\rho e^{i\varphi Z/2})$ and the classical label $m$.
 

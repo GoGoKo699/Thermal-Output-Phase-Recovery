@@ -5,7 +5,7 @@
 | Case | Optimal local information |
 | --- | --- |
 | Phase encoded before pure exchange, ideal equatorial bath detection | Exactly $N^2$ with $N$ sensor uses |
-| Imperfect detector or a residual conditional phase | Order $N\min\lbrace N,(D+\sin^2(\chi/2))^{-1}\rbrace $ at fixed exchange and full-rank bath state |
+| Imperfect detector or a residual conditional phase | Order $N\min\lbrace N,(D+\sin^2(\chi/2))^{-1}\rbrace$ at fixed exchange and full-rank bath state |
 | Frequency encoded during the specified exchange Hamiltonian | The same order, with an ideal leading coefficient set by the exchange angle |
 
 The detector defect $D$ is the weighted loss of squared transverse contrast across its POVM effects. Tilt $u$ from the equator in the $Z$ direction and independent flagged erasure probability $\epsilon$ give $D=(1-\epsilon)u^2+\epsilon$. The conditional phase $\chi$ measures the part of the two-qubit gate's phase that local energy-basis rotations cannot absorb. Quadratic scaling requires a combined defect of order at most $1/N$. This is an all-trial statement with a calibrated classical phase reference and one fresh bath qubit per use.
