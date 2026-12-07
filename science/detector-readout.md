@@ -21,9 +21,9 @@ p s E_{10} & c(p E_{00}+q e^{-i\chi}E_{11})\\
 \end{pmatrix}.
 ```
 
-The sensor party chooses the spectral measurement of a polar unitary $V_m$ satisfying $\mathrm{Tr}(V_m B_m)=\lVert B_m\rVert _1$. If $P_{m,y}$ are its spectral projectors, the fine outcomes have coefficients $C_{m,y}=\mathrm{Tr}(P_{m,y}B_m)$. The sum over $y$ of their absolute values equals $\lVert B_m\rVert _1$. The polar choice gives one inequality by decomposing the trace. The reverse inequality follows by choosing unit-modulus phases on the eigenspaces to align the terms, then applying trace-norm duality. This readout needs one projective sensor measurement conditional on the flag.
+The sensor party chooses the spectral measurement of a polar unitary $V_m$ satisfying $\mathrm{Tr}(V_m B_m)=\lVert B_m\rVert_{1}$. If $P_{m,y}$ are its spectral projectors, the fine outcomes have coefficients $C_{m,y}=\mathrm{Tr}(P_{m,y}B_m)$. The sum over $y$ of their absolute values equals $\lVert B_m\rVert_{1}$. The polar choice gives one inequality by decomposing the trace. The reverse inequality follows by choosing unit-modulus phases on the eigenspaces to align the terms, then applying trace-norm duality. This readout needs one projective sensor measurement conditional on the flag.
 
-For a two-by-two matrix $B$, $\lVert B\rVert _1^2=\mathrm{Tr}(B^\dagger B)+2|\det B|$. Consequently $G=\sum_m\lVert B_m\rVert _1$ satisfies
+For a two-by-two matrix $B$, $\lVert B\rVert_{1}^2=\mathrm{Tr}(B^\dagger B)+2|\det B|$. Consequently $G=\sum_m\lVert B_m\rVert_{1}$ satisfies
 
 ```math
 \|B_m\|_1
