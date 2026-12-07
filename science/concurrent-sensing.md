@@ -86,7 +86,7 @@ The second line uses $\sum_m E_m=I$. Write $t_m=\sqrt{r_{mx}^2+r_{my}^2}$, so th
 =-\frac{i}{2}\left(1+\frac{c\gamma}{c^2+s^2\ell}\right).
 ```
 
-The visibility satisfies $1-|T(0)|=\Theta(D+\kappa^2)$ and $|T(0)|\ge c^2\cos(\chi_0/2)$. These bounds hold because $1-\sqrt{1-4pq\,\kappa^2}$ is between $2pq\,\kappa^2$ and $4pq\,\kappa^2$. The magnitude of the phase slope is at least $1/2$.
+The visibility satisfies $1-|T(0)|=\Theta(D+\kappa^2)$ and $|T(0)|\ge c^2\cos(\chi_0/2)$. These bounds hold because $1-\sqrt{1-4pq\kappa^2}$ is between $2pq\kappa^2$ and $4pq\kappa^2$. The magnitude of the phase slope is at least $1/2$.
 
 Prepare a $k$-sensor GHZ block with relative phase $\beta$ in $|0^k\rangle+e^{i\beta}|1^k\rangle$. Choose $\beta$ uniformly from four quadratures and retain it. For its flags $\mathbf m$, multiply the $W_{m_j}$ outcomes to get parity $Y$. The bounded complex score $Y e^{i\beta-i\sum_j\psi_{m_j}}$ has expectation $T(\omega)^k/2$. The phase average cancels both the input-diagonal contributions and the harmonic with the opposite sign. At the nominal phase, take the imaginary quadrature of this score after compensating its known phase. Its variance is at most one and the magnitude of the expectation slope is at least $k|T(0)|^k/4$. The classical information inequality gives per-block Fisher information at least $k^2|T(0)|^{2k}/16$. Independent blocks of size $k$ of order $\min\lbrace N,(D+\kappa^2)^{-1}\rbrace$ give the claimed rate. This is a phase-cycled implementation of [the local readout](detector-readout.md).
 

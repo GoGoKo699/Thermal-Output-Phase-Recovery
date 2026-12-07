@@ -30,7 +30,7 @@ D=\sum_mw_m(1-t_m^2),\qquad \kappa=\sin(\chi/2).
 
 Exactly $D=0$ means each nonzero effect is rank-one and equatorial. Measuring a tilted projective axis with $Z$ component $u$ and erasing its outcome with probability $\epsilon$ produces two retained effects and an erasure effect $\epsilon I$, giving $D=(1-\epsilon)u^2+\epsilon$. Classical sign flips of probability $f$ on an equatorial two-outcome detector give $D=4f(1-f)$. Phase jitter with no per-use record reduces the transverse Bloch vector by the magnitude of the first circular moment.
 
-For phase encoding before collision, the canonical matrix covers every nondegenerate number-conserving two-qubit unitary up to a global phase and known local $Z$ rotations. The gauge-invariant phase is the argument of $U_{00,00}U_{11,11}/\det U_{\rm odd}$. Local pre-rotations commute with the signal or preserve the bath state. Local post-rotations redefine measurement axes, with bath transverse magnitudes preserved. The XY exchange family has $\chi=0$. The isotropic partial SWAP $e^{-ig\,\mathrm{SWAP}}$ has $\chi=-2g$ modulo $2\pi$.
+For phase encoding before collision, the canonical matrix covers every nondegenerate number-conserving two-qubit unitary up to a global phase and known local $Z$ rotations. The gauge-invariant phase is the argument of $U_{00,00}U_{11,11}/\det U_{\rm odd}$. Local pre-rotations commute with the signal or preserve the bath state. Local post-rotations redefine measurement axes, with bath transverse magnitudes preserved. The XY exchange family has $\chi=0$. The isotropic partial SWAP $e^{-ig\mathrm{SWAP}}$ has $\chi=-2g$ modulo $2\pi$.
 
 ## Results
 
