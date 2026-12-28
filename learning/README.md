@@ -1,9 +1,8 @@
 # Learn Thermal Output Phase Recovery
 
-Start with the two-qubit collision and a single bath bit. The bath measurement determines which sensor observable to read. At pure exchange, this procedure exactly implements a pre-collision transverse sensor measurement. The project then asks which detector errors and collision phases prevent that recovery from scaling to many sensors.
+Start with one thermal collision. One bit from the bath detector selects a sensor measurement that recovers the pre-collision transverse observable under pure exchange. How does the answer change if the detector must carry its own phase standard?
 
-- [Watrous bridge](WATROUS_BRIDGE.md) gives the targeted textbook reading and connects it to the collision instrument, the local receiver, and the adaptive bound.
-- [30-milestone map](MILESTONES.md) takes the reader from qubit states and channels through the tolerance law and simultaneous-sensing extension.
-- [Exact model](../science/model.md) specifies the signal ordering, resource budget, and scope of the claims.
-
-For the finite-token extension, use the [relational phase measurement bridge](FINITE_TOKEN_BRIDGE.md) with the [two-collision account](../science/finite-detector-token.md).
+* Use the [Watrous bridge](WATROUS_BRIDGE.md) to translate textbook channels and measurements into the [collision experiment](../science/model.md).
+* Follow [30 milestones](MILESTONES.md) from the first collision through the calibrated detector law, simultaneous sensing and the finite-resource problem.
+* For M28 and M29, read the [relational measurement example](FINITE_TOKEN_BRIDGE.md). Compare a [two-call storage cap](../science/finite-detector-token.md) with the [initial phase span of one token](../science/detector-span.md).
+* Reproduce the [terminal charge comparison](../verification/README.md#one-reference-across-many-outputs) to see what is lost when a reported variable is discarded.

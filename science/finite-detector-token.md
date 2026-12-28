@@ -13,15 +13,15 @@ Fix $`p=q=c^2=s^2=1/2`$, $`\chi=0`$, and the local operating point $`\varphi_0=0
 |\mathrm{GHZ}_\varphi\rangle=(|00\rangle+e^{2i\varphi}|11\rangle)/\sqrt2 .
 ```
 
-The two inputs to the bath ports are independently maximally mixed. Write $`U^{[2]}=U_{S_1B_1}\otimes U_{S_2B_2}`$, in the corresponding tensor order. For the pulled-back effect $`E_j`$ of a complete classical detector record $`j`$, let
+The two inputs to the bath ports are independently maximally mixed. Write $`U^{[2]}=U_{S_{1}B_{1}}\otimes U_{S_{2}B_{2}}`$, in the corresponding tensor order. For the pulled-back effect $`E_j`$ of a complete classical detector record $`j`$, let
 
 ```math
 \begin{aligned}
 \Omega_\varphi
  &= \big[U^{[2]}(|\mathrm{GHZ}_\varphi\rangle\langle\mathrm{GHZ}_\varphi|
-       \otimes I_{B_1B_2}/4)U^{[2]\dagger}\big]\otimes |+\rangle\langle+|_R,\\
+       \otimes I_{B_{1}B_{2}}/4)U^{[2]\dagger}\big]\otimes |+\rangle\langle+|_R,\\
 \sigma_j(\varphi)
- &= \mathrm{Tr}_{B_1B_2R}\big[(I_{S_1S_2}\otimes E_j)\,\Omega_\varphi\big].
+ &= \mathrm{Tr}_{B_{1}B_{2}R}\big[(I_{S_{1}S_{2}}\otimes E_j)\,\Omega_\varphi\big].
 \end{aligned}
 ```
 
@@ -66,3 +66,7 @@ At width two, the detector can retain the token and the first bath and emit a de
 ## Coarse parity
 
 For the physical parity of the sign receivers, use the common equatorial angle $`\alpha=\varphi_0-\pi/4`$ in the detector sign instruments and measure the local sensor reflection $`cX_\alpha+(-1)^g sZ`$ associated with the corresponding sign. Multiply the two sensor outcomes and discard the detector flags after applying their corrections. The resulting parity means are $`V\cos(2(\varphi-\alpha))`$. The bath-independent term has visibility $`1/4`$. Each term that changes just one bath charge contributes $`1/8`$ at width two, and the double change that connects the two GHZ components is outside the token span. The first charge split halves the second-slot-only contribution. The visibility is therefore $`1/2`$ at width two and $`7/16`$ for the first charge split. At quadrature the respective binary Fisher informations are $`1`$ and $`49/64`$. These parity scores use the same supplied token and count every trial.
+
+## From two calls to a growing batch
+
+The two-call comparison fixes a two-level input token and prices the charge span retained between arrivals. The [many-call problem](detector-span.md) instead prices the initial token while allowing the ladder to grow. In the balanced two-call example, keeping the terminal charge alongside parity raises the information from 1 to $`64/55`$. This still compresses the sensor outcomes, which explains why it lies below the full-record scores in the table.

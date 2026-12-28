@@ -1,6 +1,6 @@
 # Project understanding map
 
-This map has 13 background/preliminaries milestones and 17 narrative/innovation milestones. The background connects registers, bath access, channels and local information. The narrative follows the physical receiver, its visibility law, the matching causal bound and the simultaneous-sensing extension. The map belongs to the project and supports a common reading route.
+This map has 13 background/preliminaries milestones and 17 narrative/innovation milestones. The background connects registers, bath access, channels and local information. The narrative connects the physical receiver and its matching causal bound to two changes in the experiment, simultaneous sensing and a finite phase reference. The map belongs to the project and supports a common reading route.
 
 Use the [Watrous bridge](WATROUS_BRIDGE.md) for the targeted anchor reading. The scientific references at each milestone give the authoritative statement or derivation.
 
@@ -10,7 +10,7 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) for the targeted anchor reading. The
 | M06–M13 | Translate the experiment into a flagged channel and local estimation task. |
 | M14–M21 | Discover the exact receiver and its attainable tolerance. |
 | M22–M26 | Establish the causal bound and match it with the receiver. |
-| M27–M30 | Extend the story to a concurrent signal and reconcile the physical scope. |
+| M27–M30 | Change the signal timing, account for detector phase resources and compare the operational limits. |
 
 ## Background and preliminaries
 
@@ -162,13 +162,13 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) for the targeted anchor reading. The
 
 **Central question.** Which resources are fixed in the optimization?
 
-**Understanding target.** State what N counts, which detector outcomes and sensor controls are available, and what bath data remain hidden. Distinguish fixed exchange from an N-dependent detector family.
+**Understanding target.** State what N counts, which detector outcomes and sensor controls are available, and what bath data remain hidden. Distinguish fixed exchange from an N-dependent detector family. Identify whether the detector receives an external standard or one aligned quantum state, and distinguish its initial charge span from charge retained between arrivals.
 
 **Prerequisites.** M01–M12.
 
 **Conceptual connection.** Combine the physical model, information criterion and allowed receiver into the question answered by the matching bounds.
 
-**Canonical sources.** [Model](../science/model.md)
+**Canonical sources.** [Model](../science/model.md) · [Charge budgets](../science/detector-span.md#two-optimizations)
 
 ## Narrative and innovation
 
@@ -330,50 +330,48 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) for the targeted anchor reading. The
 
 ### M27 The derivative during exchange
 
-**Central question.** Which part of the simultaneous signal survives the ideal receiver?
+**Central question.** Which part of a concurrent signal survives the ideal receiver?
 
-**Understanding target.** Express the derivative using the collision-frame average of the signal generator. Identify why its sensor Z coefficient is the recovered local phase slope.
+**Understanding target.** Express the derivative using the collision-frame average of the signal generator. Identify how its sensor Z coefficient sets the local phase slope and how this generator enters the gauge for imperfect detection.
 
-**Prerequisites.** M04–M05, M14, M26.
+**Prerequisites.** M04–M05, M14, M20, M24–M26.
 
-**Conceptual connection.** The ideal detector supports quadratic information with leading coefficient A², where A = (1 + cos(g) sin(g)/g)/2 is the time-averaged sensor contribution in the specified exchange path.
-
-**Canonical sources.** [Concurrent sensing](../science/concurrent-sensing.md)
-
-### M28 Robustness with a concurrent signal
-
-**Central question.** What changes in the tolerance proof when the signal and exchange overlap?
-
-**Understanding target.** Trace how the effective signal generator enters the adaptive gauge and how the near-ideal local receiver maintains a nonzero fringe slope.
-
-**Prerequisites.** M20, M24–M27.
-
-**Conceptual connection.** The same detector and gate tolerance order can survive a different timing model, while the ideal slope depends on how the Hamiltonian acts.
+**Conceptual connection.** The concurrent path preserves the detector tolerance order. Its ideal leading coefficient is $`A^2`$ with $`A=(1+\cos(g)\sin(g)/g)/2`$. The endpoint unitary alone cannot specify that derivative.
 
 **Canonical sources.** [Concurrent sensing](../science/concurrent-sensing.md) · [Converse](../science/converse.md)
 
-### M29 Which comparisons are operationally matched?
+### M28 One shared phase reference
 
-**Central question.** How does a finite collision relate to continuous monitoring and channel-estimation theory?
+**Central question.** Why does a reference used at every detector step enter the adaptive bound only once?
 
-**Understanding target.** Distinguish physical qubit-output access, bosonic homodyne detection, and mathematical purification. Attribute the channel-gauge method and identify which collision estimates are established here.
+**Understanding target.** Track a common rotation of token and outputs through a classical transcript. Explain the role of the unseen purification, the absence of a quantum return link and the cancellation between different calls. Match the bound by choosing between a shorter GHZ block and individual sensors.
 
-**Prerequisites.** M13, M26–M28.
+**Prerequisites.** M03, M06–M08, M12–M15, M20, M25.
 
-**Conceptual connection.** The scope and provenance explain which established results transfer and which require the present detector-specific identities.
+**Conceptual connection.** The detector can store incoming charge. Its initial charge span controls the phase resource, while its interarrival span limits which coherent operations it can perform later.
 
-**Canonical sources.** [Research attribution](../references/RELATED_WORK.md) · [Model](../science/model.md)
+**Canonical sources.** [Watrous bridge](WATROUS_BRIDGE.md#one-reference-and-two-budgets) · [Adaptive bound](../science/detector-span.md#adaptive-upper-bound) · [Two-call comparison](../science/finite-detector-token.md)
+
+### M29 The GHZ staircase
+
+**Central question.** Why can a full GHZ probe lose nearly all its sensitivity at a span where a shorter block still achieves quadratic scaling?
+
+**Understanding target.** Compare the branch-dependent outgoing charge distributions. Use their separation and width to identify the overlapping packets, then explain how the detector signs and terminal charge recover the within-sector signal. Distinguish this parity statistic from complete sensor readout.
+
+**Prerequisites.** M05, M07, M10–M11, M15, M28.
+
+**Conceptual connection.** The common charge average gives a global upper bound. A sequence of charge-preserving sign measurements attains the plateaus away from the transition regions.
+
+**Canonical sources.** [Relational measurement](FINITE_TOKEN_BRIDGE.md) · [Charge-resolved receiver](../science/detector-span.md#a-receiver-with-a-terminal-charge-record) · [Staircase proof](../science/detector-span.md#why-the-limit-is-a-staircase)
 
 ### M30 Synthesize the resource story
 
 **Central question.** What can an experiment gain from collecting a thermal output?
 
-**Understanding target.** Explain the ideal one-bit recovery, the two independent sources of loss, the matching order for optimized local information, and the roles of temperature, calibration and signal timing.
+**Understanding target.** Explain the ideal one-bit recovery, the separate costs of a local detector defect and a residual collision phase, and how signal timing affects sensitivity. For a detector with one phase token, distinguish optimized probes from a fixed GHZ input. State which phase standard, charge storage, classical reports and sensor controls each comparison supplies.
 
 **Prerequisites.** M14–M29.
 
-**Conceptual connection.** Integrate the mechanism, detector tolerance and causal converse into one scientific answer, and locate collective bath readout and global phase estimation outside the established scope.
+**Conceptual connection.** Connect the measured thermal output and the unobserved purification to the correct physical model. Identify which channel and reference-frame arguments transfer from earlier work and why a local sensitivity guarantee leaves global phase ambiguity unresolved.
 
-**Canonical sources.** [Model](../science/model.md) · [Receiver](../science/detector-readout.md) · [Converse](../science/converse.md) · [Concurrent sensing](../science/concurrent-sensing.md) · [Research attribution](../references/RELATED_WORK.md)
-
-**Finite-reference application.** Read the [relational phase bridge](FINITE_TOKEN_BRIDGE.md) and [two-collision comparison](../science/finite-detector-token.md). For the fixed GHZ probe, explain why the two-sign record, its terminal-charge refinement and the binary sensor parity have different Fisher information.
+**Canonical sources.** [Model](../science/model.md) · [Receiver](../science/detector-readout.md) · [Converse](../science/converse.md) · [Concurrent sensing](../science/concurrent-sensing.md) · [One token](../science/detector-span.md) · [Research attribution](../references/RELATED_WORK.md)
