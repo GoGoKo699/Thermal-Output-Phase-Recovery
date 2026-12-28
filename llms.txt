@@ -1,17 +1,17 @@
 # Thermal Output Phase Recovery
 
-> Sharp phase-metrology tolerance for a qubit sensor colliding with a full-rank thermal qubit, with local bath-output measurements and retention of the sensor output.
+> An outgoing bath can restore phase sensitivity in a retained sensor. A fixed calibrated detector and a single quantum phase reference shared across calls obey different resource laws.
 
-- [Start](README.md): principal claims, physical meaning, scope and reader routes.
-- [Scientific account](science/README.md): guided sequence through the model, construction and converse.
-- [Exact model](science/model.md): fixed detector POVM, fresh baths, conditional gate phase, all-trial accounting and uniform asymptotic statements.
-- [Readout](science/detector-readout.md): exact ideal observable, a local polar receiver and GHZ block information.
-- [Causal converse](science/converse.md): hidden refinement and explicit Kraus gauge.
-- [Simultaneous sensing](science/concurrent-sensing.md): specified Hamiltonian, local tolerance law and ideal leading coefficient.
-- [Learn](learning/README.md): Watrous bridge and 30 milestones.
-- [Verify](verification/README.md): deterministic checks and commands.
-- [Compare](references/RELATED_WORK.md): closest work, educational source and proof dependencies.
+- [Start](README.md) gives the physical question, principal claims and reproduction commands.
+- [Scientific account](science/README.md) separates the three detector budgets.
+- [Exact model](science/model.md) defines the phase-first collision, fresh thermal baths and uniform fixed-POVM theorem.
+- [Readout](science/detector-readout.md) derives the ideal observable, polar receiver and GHZ block information.
+- [Causal converse](science/converse.md) explains the hidden refinement and explicit Kraus gauge.
+- [Simultaneous sensing](science/concurrent-sensing.md) specifies a different Hamiltonian path and its ideal leading coefficient.
+- [One phase token across N calls](science/detector-span.md) proves the optimal order min(N²,N+L²) for initial token span L. The full GHZ staircase concerns a fixed probe. The limit formula excludes integer span ratios. The detector may accumulate charge, and the sensor laboratory retains a phase standard.
+- [Two-call memory cap](science/finite-detector-token.md) fixes the initial token and varies charge retained between arrivals. Distinguish joint sensor readout from coarse parity.
+- [Study](learning/README.md) connects the Watrous bridge and [30 milestones](learning/MILESTONES.md).
+- [Verify](verification/README.md) gives both Python checkers and finite test values.
+- [Compare](references/RELATED_WORK.md) credits the channel estimation, charge twirling and harmonic score ingredients.
 
-Scope: detector effects may depend on the number of calls but are fixed within a run. The phase reference is calibrated, the full-rank bath inputs are fresh, and every attempted call counts. The sharp scaling is for local Fisher information. The two signal timing models are specified separately.
-
-- [Finite detector phase token](science/finite-detector-token.md): two GHZ calls, causal detector charge spans, joint sensor SLD score, and coarse parity.
+All bounds concern local Fisher information, with every attempted call charged. The calibrated local detector may depend on the number of calls but is fixed within a run. Its defect parameter cannot be applied independently to repeated uses of one shared reference.
